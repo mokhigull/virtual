@@ -36,7 +36,7 @@ st.markdown("""
         padding: 24px; border-radius: 12px; text-align: center; margin: 12px 0;
     }
     .result-score { font-size: 2.2em; font-weight: bold; color: #ffffff !important; }
-    .result-label { font-size: 1.15em; color: #a8c8f8 !important; margin-top: 6px; }
+    .result-label { font-size: 1.15em; color: #ffffff !important; margin-top: 6px; }
     .info-box {
         background-color: #dce8ff; color: #102a4c !important;
         padding: 12px 18px; border-radius: 8px; margin: 8px 0;
